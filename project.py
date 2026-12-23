@@ -2,6 +2,9 @@
 
 import tkinter as tk
 
+player_hp=100
+
+
 game_window=tk.Tk()
 game_window.title("game")
 game_window.configure(bg="#e8eef7")
