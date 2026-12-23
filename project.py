@@ -7,7 +7,9 @@ class player:
   self.maxhp = 100
   self.xp = 0
   def level_hp(self):
-   self.maxhp += 10
+   if self.xp >= 100:
+    self.maxhp += 10
+    self.xp-=100
   def level_dmg(self):
    self.dmg += 1
   def heal(self):
