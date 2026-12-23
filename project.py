@@ -1,8 +1,19 @@
 #make game like 3 goblets but the random loot generation is removed, only one enemy spanws at a time, and you can only level stats with no gear or other stuff to code.
-
 import tkinter as tk
+class player:
+ def init(self):
+  self.hp = 100
+  self.dmg = 10
+  self.maxhp = 100
+  self.xp = 0
+  def level_hp(self):
+   self.maxhp += 10
+  def level_dmg(self):
+   self.dmg += 1
+  def heal(self):
+   self.hp=self.maxhp
+   
 
-player_hp=100
 
 
 game_window=tk.Tk()
@@ -15,12 +26,12 @@ play = tk.Button(
     font=("Arial", 12, "bold"),
     bg="#2b6cb0", fg="white",
     activebackground="#1a4a80", activeforeground="white",
-    cursor="hand2", padx=20, pady=4,
-)
+    cursor="hand2", padx=20, pady=4,)
+
 play.pack(pady=250)
 
+def game():
+ 
 
-
-
-game_window.mainloop()
+ game_window.mainloop()
 
